@@ -9,7 +9,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'OPTIONS') {
     exit();
 }
 
-$mysqli = new mysqli("localhost", "root", "", "lost_found_db");
+$mysqli = new mysqli("sql206.infinityfree.com", "if0_42058399", "uuWd5aRGpG5", "if0_42058399_lostfounddb");
+
 if ($mysqli->connect_error) {
     echo json_encode([]);
     exit();
@@ -21,10 +22,11 @@ $items = [];
 while ($row = $result->fetch_assoc()) {
     if (!empty($row['photo']) && $row['photo'] !== 'null') {
         $filename = basename($row['photo']);
-        $row['photo'] = "http://localhost/lostfound/uploads/" . $filename;
+        $row['photo'] = "https://lostfounduaf.great-site.net/lostfound/uploads/" . $filename;
     } else {
         $row['photo'] = null;
     }
+
     $items[] = $row;
 }
 

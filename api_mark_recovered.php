@@ -2,7 +2,7 @@
 header("Access-Control-Allow-Origin: *");
 header("Content-Type: application/json");
 
-$mysqli = new mysqli("localhost", "root", "", "lost_found_db");
+$mysqli = new mysqli("sql206.infinityfree.com", "if0_42058399", "uuWd5aRGpG5", "if0_42058399_lostfounddb");
 if ($mysqli->connect_error) {
     echo json_encode(['success' => false]); exit;
 }

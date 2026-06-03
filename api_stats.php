@@ -9,7 +9,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'OPTIONS') {
     exit();
 }
 
-$mysqli = new mysqli("localhost", "root", "", "lost_found_db");
+$mysqli = new mysqli("sql206.infinityfree.com", "if0_42058399", "uuWd5aRGpG5", "if0_42058399_lostfounddb");
 if ($mysqli->connect_error) {
     echo json_encode(["total" => 0, "lost" => 0, "found" => 0, "resolved" => 0]);
     exit;

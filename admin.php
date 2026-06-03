@@ -7,7 +7,7 @@ if (!isset($_SESSION['admin'])) {
     exit;
 }
 
-$mysqli = new mysqli("localhost", "root", "", "lost_found_db");
+$mysqli = new mysqli("sql206.infinityfree.com", "if0_42058399", "uuWd5aRGpG5", "if0_42058399_lostfounddb");
 if ($mysqli->connect_error) {
     die("Database connection failed");
 }
